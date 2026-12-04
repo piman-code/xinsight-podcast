@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 5일</title>
+      <description>AI 배포 인프라와 의료 오픈모델, 미국 고용과 소비심리, 강남 분양가와 보유세 부담을 전하는 아침 브리프</description>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-5-d1a42c28-2026-12-04</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-1191cc58-6774-4a50-81d6-00a811bf8536.mp3" length="4777854" type="audio/mpeg"/>
+      <itunes:duration>4:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 4일</title>
       <description>오픈에이아이 재단의 비영리 지원과 클로드의 새 기능, 교육 예산 확정, 미국 서비스업 지표와 공공주택 공급 소식을 전합니다.</description>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
