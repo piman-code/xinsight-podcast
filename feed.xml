@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Xinsight English Edition — December 10, 2026</title>
+      <description>TSMC's record November, Chinese firms renting American data centers, Meta's Muse in Korea, easier college entrance exam results, a Seoul stock rebound, and falling Seoul home prices.</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-english-edition-december-10-2026-2026-12-10</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-e1b07bc0-7783-4d96-8677-1e40528811d8.mp3" length="7144830" type="audio/mpeg"/>
+      <itunes:duration>7:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 9일</title>
       <description>메타 소형 모델과 앤스로픽 안전장치, 진로쌤 정식 운영, 코스피 전망 하향과 분양전망 악화를 전합니다.</description>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
