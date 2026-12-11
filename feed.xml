@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 12일</title>
+      <description>오픈AI GPT-6.3 아스트라 공개, 2027 수능 영어 1등급 9.76%, 외국인 주식자금 역대 최대 순유출, 서울 전세 96주 연속 상승까지 아침 핵심 소식 열 가지.</description>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-12-17b0b49a-2026-12-11</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-e01fffb6-9436-4e8f-a19c-92c91ad8370b.mp3" length="4874622" type="audio/mpeg"/>
+      <itunes:duration>5:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 11일</title>
       <description>서연과 지훈이 전하는 12월 11일 아침 소식: GPT-6.2 아스트라의 단백질 분석, 클로드 듀엣 정식 공개, 2027 수능 결과, 미국 11월 물가와 코스피 반등, 서울 집값과 쪽방촌 공급 계획.</description>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
