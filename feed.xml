@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 18일</title>
+      <description>클로드 연구 가설 공개와 음성 입력, 수능 부정행위 처벌 강화, 유럽·영국 금리 엇갈림과 서울 집값 하락을 전합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-18-e42d0759-2026-12-17</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-dbf73cb8-9940-405f-ad2f-7700838fe06b.mp3" length="5149028" type="audio/mpeg"/>
+      <itunes:duration>5:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 17일</title>
       <description>클로드의 업무 도구 진출과 생산성 격차, 교실 AI 윤리 기준, 증권사 규제와 부동산 단속 조직까지 아홉 가지 소식</description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
