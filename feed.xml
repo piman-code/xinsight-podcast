@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 21일</title>
+      <description>인도 신입 IT 채용 급감과 자사고 경쟁률 10년 최저, 서울 집값 97주 만에 하락 전환까지 오늘의 핵심 소식을 전합니다.</description>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-21-4f9c56fe-2026-12-20</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-0a7a2f91-a505-460e-92b5-72ae2d14b612.mp3" length="4809188" type="audio/mpeg"/>
+      <itunes:duration>4:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 20일</title>
       <description>맞춤형 칩 커널 자동 최적화와 로컬 오픈웨이트, 성급한 읽기와 정부 부채 역대 최고를 전합니다.</description>
       <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
