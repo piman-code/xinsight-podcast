@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 23일</title>
+      <description>앤트로픽 AI 속도 제한 실험, 신입 채용 감소, 정시 접수 대책과 연말 증시·서울 주택 시장</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-23-a11410ab-2026-12-22</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-ee186aa4-c612-48a2-9f79-a9ce18aa4f33.mp3" length="5498468" type="audio/mpeg"/>
+      <itunes:duration>5:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 22일</title>
       <description>클로드 오퍼스·소네트 5.6 공개와 학폭 개선안, 수출·코스피 강세, 서울 월세 부담을 전합니다.</description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
