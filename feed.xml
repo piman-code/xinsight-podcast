@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 28일</title>
+      <description>반도체가 AI 메모리와 수출을 끌지만 물가 부담은 이어지고, 집값 양극화가 커진 월요일 아침 브리프</description>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-28-4b81b3a1-2026-12-27</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-26fefe1d-847d-41ad-b7f4-2b3bb4eb4401.mp3" length="6353252" type="audio/mpeg"/>
+      <itunes:duration>6:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 27일</title>
       <description>챗봇 안전 조언 철회, 교권침해 보호 절차, 전기차 비중과 지역별 집값 흐름을 전합니다.</description>
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
