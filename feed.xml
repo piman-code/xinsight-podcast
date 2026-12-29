@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 30일</title>
+      <description>인공지능 청년 채용 지원과 시험 부정, 코스피 반등과 내년 정책, 임대주택과 재건축 부담금까지 열두 가지 소식</description>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2026-12-30-2c3e3ca5-2026-12-29</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-e78427ad-70c1-4e96-a9c0-e5cd324246d2.mp3" length="6422372" type="audio/mpeg"/>
+      <itunes:duration>6:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 29일</title>
       <description>AI 칩 통제 처벌, 국교위 10년 계획 시안, 코스피 하락과 내년 성장 전망, 분양·집값 조정까지 열 가지 소식</description>
       <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
