@@ -11,6 +11,15 @@
     <itunes:image href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/cover.jpg"/>
     <atom:link href="https://raw.githubusercontent.com/piman-code/xinsight-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>파이맨의 Xinsight 모닝 브리프 — 2027년 1월 1일</title>
+      <description>인공지능 전력 계약부터 한국 물가와 서울 집값까지, 새해 첫날 핵심 소식을 전합니다.</description>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">xinsight-2027-1-1-1dfcebdd-2026-12-31</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1272761839263039/2305b74d-d208-4252-87c4-423d2d552529/ep-1fb4a98c-94d0-4a78-8b6d-9d9cfc040ff5.mp3" length="3666788" type="audio/mpeg"/>
+      <itunes:duration>3:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>파이맨의 Xinsight 모닝 브리프 — 2026년 12월 31일</title>
       <description>오픈AI 재단 기부 약정과 교육 논란, 코스피 연말 마감, 첨단산업 정책 자금, 서울 주거비 소식을 전합니다.</description>
       <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
